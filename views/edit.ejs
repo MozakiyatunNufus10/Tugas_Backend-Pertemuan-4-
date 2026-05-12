@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h1>Edit User</h1>
+
+    <form action="/edit/<%= user.id %>" method="POST" enctype="multipart/form-data">
+        <input type="text" name="name" value="<%= user.name %>"><br>
+        <input type="email" name="email" value="<%= user.email %>"><br>
+        <input type="file" name="file"><br>
+        <button type="submit">Update</button>
+    </form>
+
+</body>
+
+</html>
